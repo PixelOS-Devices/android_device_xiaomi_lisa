@@ -4,3 +4,6 @@ ro.hardware.audio.primary=lisa
 # Fingerprint
 persist.vendor.fingerprint.type=side
 persist.vendor.fingerprint.sensor_location=1080|960|200|local:4630946480857061762,1080|960|200|local:4630946622257352578
+
+# Display
+vendor.display.gpu_comp_4k_video=1
